@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.8.1](https://github.com/mrghasemi1992/money-pwa/compare/v0.8.0...v0.8.1) (2026-12-31)
+
+
+### Bug fixes
+
+* point to money-pwa and announce the end of development ([#182](https://github.com/mrghasemi1992/money-pwa/issues/182)) ([69bce71](https://github.com/mrghasemi1992/money-pwa/commit/69bce71cab0b81ee7bd514e66b59de2386ca349f))
+
 ## [0.8.0](https://github.com/mrghasemi1992/money-pwa/compare/v0.7.0...v0.8.0) (2026-11-26)
 
 
