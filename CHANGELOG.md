@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.8.2](https://github.com/mrghasemi1992/money-pwa/compare/v0.8.1...v0.8.2) (2026-12-31)
+
+
+### Bug fixes
+
+* say a new desktop app replaces the web app ([#185](https://github.com/mrghasemi1992/money-pwa/issues/185)) ([6521920](https://github.com/mrghasemi1992/money-pwa/commit/652192065c7471dfbe6d733b2b1fa917644f7c88))
+
 ## [0.8.1](https://github.com/mrghasemi1992/money-pwa/compare/v0.8.0...v0.8.1) (2026-12-31)
 
 
