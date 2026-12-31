@@ -1,6 +1,9 @@
 # Updating your copy of Money
 
-Every person or family runs their own copy of Money: a fork of [mrghasemi1992/money](https://github.com/mrghasemi1992/money) on GitHub, deployed on Vercel with a Neon database ([setting one up](self-hosting.md)). New versions come out as [releases](https://github.com/mrghasemi1992/money/releases).
+> [!IMPORTANT]
+> **The Money web app is no longer developed.** Update once more to the latest release; there will be no new ones after the final release. Your copy and its data keep working. To keep a file of your transactions, export them as CSV ([user guide](user-guide.md)).
+
+Every person or family runs their own copy of Money: a fork of [mrghasemi1992/money-pwa](https://github.com/mrghasemi1992/money-pwa) on GitHub, deployed on Vercel with a Neon database ([setting one up](self-hosting.md)). New versions come out as [releases](https://github.com/mrghasemi1992/money-pwa/releases).
 
 ## Which version you run
 
@@ -33,11 +36,11 @@ Skipping versions is fine: every update the database hasn't had yet runs in orde
 
 1. In Vercel, open your project → **Deployments**, then the failed deployment → **Building**. The last red lines say why.
 2. Check the release notes: a **⚠ Breaking changes** step that wasn't done (for example a new environment variable) is the usual reason. Do it, then **Redeploy** the failed deployment.
-3. Otherwise, open an [issue](https://github.com/mrghasemi1992/money/issues) with your version, the release you synced to and those last lines of the log. Leave out secrets, passwords and anything from your book.
+3. Otherwise, stay on the version you run: it keeps working. No fixes come from this repository any more, but you can fix the problem in your own fork.
 
 **The new version runs, but something is wrong.**
 
 1. Go back: in Vercel → **Deployments**, open the previous production deployment, and choose **Instant Rollback** in its **⋯** menu. Your domain serves the previous version within seconds.
 2. Your data stays as the new version left it: database updates aren't undone, and they are written so the previous version still works with them, unless the release notes say otherwise.
-3. Report it in an [issue](https://github.com/mrghasemi1992/money/issues), as above.
-4. After a rollback, Vercel stops putting new deployments live by itself. When a fixed release is out, click **Sync fork**, then in **Deployments** open the new deployment and choose **Promote** (or **Undo Rollback** first), so updates go live automatically again.
+3. Stay on the previous version, or fix the problem in your own fork: no fixes come from this repository any more.
+4. After a rollback, Vercel stops putting new deployments live by itself. To go live again with a newer deployment, in **Deployments** open the new deployment and choose **Promote** (or **Undo Rollback** first), so updates go live automatically again.

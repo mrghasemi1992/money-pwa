@@ -1,4 +1,9 @@
-# Money
+# Money (web app)
+
+> [!IMPORTANT]
+> **This project is no longer developed.** A local Money app, written in Rust, is being developed in its place. This repository (formerly `money`, now `money-pwa`) stays online for reference: copies that are already running keep working, but there will be no new features, bug fixes or security fixes.
+>
+> **این پروژه دیگر توسعه داده نمی‌شود.** به‌جای آن، اپ لوکال «پول» با Rust در حال توسعه است. نسخه‌های نصب‌شده همچنان کار می‌کنند، اما ویژگی تازه، رفع اشکال یا به‌روزرسانی امنیتی منتشر نمی‌شود.
 
 A personal accounting app for a person or a family, in Persian (right to left) and English. Record income, expenses and transfers by hand, from a CSV file, or by telling Claude or ChatGPT, and see where the money goes.
 
@@ -19,7 +24,7 @@ A personal accounting app for a person or a family, in Persian (right to left) a
 
 Each person or family runs their own copy of Money: a fork of this repository on GitHub, deployed on free Vercel and Neon accounts. Setting one up takes about 15 minutes in the browser, with no terminal: [docs/self-hosting.md](docs/self-hosting.md).
 
-**Settings → About Money** shows the version you run, and admins see when a newer [release](https://github.com/mrghasemi1992/money/releases) is out. Updating is one click on your fork: [docs/updating.md](docs/updating.md).
+**Settings → About Money** shows the version you run, and admins see when a newer [release](https://github.com/mrghasemi1992/money-pwa/releases) is out. Updating is one click on your fork: [docs/updating.md](docs/updating.md).
 
 ## Using Money
 
@@ -38,7 +43,7 @@ Everything is in [docs/](docs/README.md), grouped by what you want to do:
 
 ## Security
 
-Please report vulnerabilities privately through the repository's **Security** tab, not in a public issue: see [SECURITY.md](SECURITY.md).
+This project gets no more security fixes: see [SECURITY.md](SECURITY.md).
 
 ## License
 

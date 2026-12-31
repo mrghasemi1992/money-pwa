@@ -26,7 +26,7 @@ const meta = {
     version: { version: "0.2.0", commit: "77b0954" },
     updateCheck: Promise.resolve<UpdateCheck>({
       latest: "0.2.0",
-      url: "https://github.com/mrghasemi1992/money/releases",
+      url: "https://github.com/mrghasemi1992/money-pwa/releases",
       available: false,
     }),
   },
@@ -45,7 +45,7 @@ export const AdminUpdateAvailable: Story = {
   args: {
     updateCheck: Promise.resolve<UpdateCheck>({
       latest: "0.3.0",
-      url: "https://github.com/mrghasemi1992/money/releases",
+      url: "https://github.com/mrghasemi1992/money-pwa/releases",
       available: true,
     }),
   },

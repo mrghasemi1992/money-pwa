@@ -1,5 +1,8 @@
 # Run your own copy of Money
 
+> [!IMPORTANT]
+> **The Money web app is no longer developed.** You can still set up a copy with this guide, but it will get no bug fixes or security fixes. A local Money app, written in Rust, is being developed in its place.
+
 Every person or family runs their own copy of Money, on their own free accounts. Setting one up takes about 15 minutes and no terminal: everything happens in the browser.
 
 **How it fits together.** Your copy is a **fork** of this repository on GitHub: a copy of the code that GitHub keeps linked to the original, so new versions reach you with one click. A **Vercel project** builds and runs your fork, and a **Neon database**, which Vercel creates for you, holds your book. You set it up in this order:
@@ -17,7 +20,7 @@ Every person or family runs their own copy of Money, on their own free accounts.
 
 ## 2. Fork the repository
 
-1. Sign in to GitHub and open [github.com/mrghasemi1992/money/fork](https://github.com/mrghasemi1992/money/fork).
+1. Sign in to GitHub and open [github.com/mrghasemi1992/money-pwa/fork](https://github.com/mrghasemi1992/money-pwa/fork).
 2. Keep the name `money`, leave **Copy the `main` branch only** ticked, and click **Create fork**.
 
 If you forked it before, skip this step and use that fork.
@@ -54,7 +57,7 @@ Money needs one random secret to protect sign-ins. It is also the **setup code**
 
 The page only works while the book has no users: once your account exists, it sends everyone to the sign-in page.
 
-New versions come out as [releases](https://github.com/mrghasemi1992/money/releases). Updating is one click on your fork: see [updating.md](updating.md).
+New versions come out as [releases](https://github.com/mrghasemi1992/money-pwa/releases). Updating is one click on your fork: see [updating.md](updating.md).
 
 ## 6. Next steps
 
@@ -69,9 +72,9 @@ New versions come out as [releases](https://github.com/mrghasemi1992/money/relea
 - **The deployment failed with “DATABASE_URL is not set”.** The database wasn't connected, or its prefix isn't `DATABASE`. In Vercel open the project → **Storage**: connect the Neon database (or create one) with the prefix `DATABASE`, then **Deployments → Redeploy**. Under **Settings → Environment Variables** you should see `DATABASE_URL`.
 - **“The setup code is incorrect.”** It must be exactly the `BETTER_AUTH_SECRET` from step 4. If you lost it, set a new one in Vercel → **Settings → Environment Variables** (edit `BETTER_AUTH_SECRET`), then **Redeploy** and use the new one. Changing it is harmless before anyone has signed in.
 - **The build log shows `NeonDbError: relation "oauth_resource" does not exist`.** This is harmless. Versions up to 0.4.0 logged it on a new copy's first build, before the database tables were created. The deployment still succeeds, and the build creates the tables right after.
-- **“Production” was ticked under “Create database branch for deployment”.** Open the database in Vercel → **Storage**, then **Open in Neon**, then **Branches**. If it lists only `main` (and branches starting with `preview/`), production uses `main` and there's nothing to do; a copy set up this way showed no extra branches after several deployments. If it lists other branches, don't change the connection: ask in the repository's [issues](https://github.com/mrghasemi1992/money/issues) first, since your latest data may be on one of them.
+- **“Production” was ticked under “Create database branch for deployment”.** Open the database in Vercel → **Storage**, then **Open in Neon**, then **Branches**. If it lists only `main` (and branches starting with `preview/`), production uses `main` and there's nothing to do; a copy set up this way showed no extra branches after several deployments. If it lists other branches, don't change the connection: check each branch in Neon first, since your latest data may be on one of them.
 - **Preview deployments fail after a few pull requests.** Each preview gets a database branch named `preview/…`, and Neon's free plan allows 10. Delete the old ones under **Branches** in Neon; keep `main`. Most copies never make previews.
-- **The build log says something else.** Open the failed deployment in Vercel → **Building**; the last red lines say why. You can ask for help in the repository's [issues](https://github.com/mrghasemi1992/money/issues).
+- **The build log says something else.** Open the failed deployment in Vercel → **Building**; the last red lines say why.
 
 ## Set up with the old Deploy button?
 

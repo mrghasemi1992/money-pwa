@@ -1,5 +1,7 @@
 # Money: a personal accounting app in Persian and English
 
+**This project (`money-pwa`, formerly `money`) is no longer developed.** A local Money app, written in Rust, replaces it. Don't start new features here; make a change only when the user asks for it.
+
 Money is a personal accounting app for a person or a family: one shared book of accounts, categories, transactions and budgets, with a Persian (right-to-left, default) and an English (left-to-right) interface, Jalali and Gregorian calendars, roles (admin, editor, viewer), reports, CSV import and export, and an MCP connector through which Claude and ChatGPT read and record transactions. Next.js on Vercel, Postgres on Neon, Better Auth. Each family self-hosts a fork. Built by Mohammad Reza Ghasemi with Claude Code; PolyForm Noncommercial License 1.0.0 (`LICENSE`), the name and logo aren't covered.
 
 ## Read before you work
