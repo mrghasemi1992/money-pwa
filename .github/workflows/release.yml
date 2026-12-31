@@ -24,7 +24,7 @@ permissions:
 jobs:
   release-please:
     # Only in the upstream repository: forks that self-host Money never cut releases.
-    if: github.repository == 'mrghasemi1992/money'
+    if: github.repository == 'mrghasemi1992/money-pwa'
     runs-on: ubuntu-latest
     steps:
       - uses: googleapis/release-please-action@v5

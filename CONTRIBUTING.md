@@ -1,5 +1,8 @@
 # Contributing to Money
 
+> [!IMPORTANT]
+> **The Money web app is no longer developed.** Issues and pull requests are not accepted any more. This guide stays for anyone who works on their own fork.
+
 This guide is for anyone who changes Money's code: the maintainer, an outside contributor or an AI agent. Money was written with Claude Code, so the documentation, not anyone's memory, is where its knowledge lives. Keep it that way: every change updates the docs it affects ([below](#keep-the-docs-up-to-date)).
 
 ## Read first
@@ -135,8 +138,6 @@ Not every feature needs every step, but go through the list:
 
 ## Getting help
 
-- **Questions, bugs and ideas:** open an [issue](https://github.com/mrghasemi1992/money/issues). For a new feature, open the issue before writing code, so the approach can be agreed first.
-- **Vulnerabilities:** privately, as [SECURITY.md](SECURITY.md) describes, never in a public issue.
 - **The maintainer** is [Mohammad Reza Ghasemi](https://github.com/mrghasemi1992).
 - **If the docs don't answer your question,** find the answer in the code, then add it to the right doc in your pull request, so the next person doesn't have to dig.
 

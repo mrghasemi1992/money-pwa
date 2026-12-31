@@ -1,5 +1,5 @@
 /** The GitHub repository Money is released from. Every copy checks it for a newer version. */
-export const UPSTREAM_REPOSITORY = "mrghasemi1992/money";
+export const UPSTREAM_REPOSITORY = "mrghasemi1992/money-pwa";
 
 export const UPSTREAM_URL = `https://github.com/${UPSTREAM_REPOSITORY}`;
 

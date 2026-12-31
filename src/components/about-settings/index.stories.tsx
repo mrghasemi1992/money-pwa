@@ -4,7 +4,7 @@ import type { UpdateCheck } from "@/types/release";
 
 import { AboutSettings } from "./index";
 
-const RELEASES = "https://github.com/mrghasemi1992/money/releases";
+const RELEASES = "https://github.com/mrghasemi1992/money-pwa/releases";
 
 const meta = {
   title: "Components/AboutSettings",
