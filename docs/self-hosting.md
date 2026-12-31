@@ -1,7 +1,7 @@
 # Run your own copy of Money
 
 > [!IMPORTANT]
-> **The Money web app is no longer developed.** You can still set up a copy with this guide, but it will get no bug fixes or security fixes. A local Money app, written in Rust, is being developed in its place.
+> **The Money web app is no longer developed.** You can still set up a copy with this guide, but it will get no bug fixes or security fixes. A new Money desktop app is being built instead.
 
 Every person or family runs their own copy of Money, on their own free accounts. Setting one up takes about 15 minutes and no terminal: everything happens in the browser.
 

@@ -1,9 +1,9 @@
 # Money (web app)
 
 > [!IMPORTANT]
-> **This project is no longer developed.** A local Money app, written in Rust, is being developed in its place. This repository (formerly `money`, now `money-pwa`) stays online for reference: copies that are already running keep working, but there will be no new features, bug fixes or security fixes.
+> **This project is no longer developed.** We're building a new Money desktop app instead. It will work offline and keep your data on your own computer.
 >
-> **این پروژه دیگر توسعه داده نمی‌شود.** به‌جای آن، اپ لوکال «پول» با Rust در حال توسعه است. نسخه‌های نصب‌شده همچنان کار می‌کنند، اما ویژگی تازه، رفع اشکال یا به‌روزرسانی امنیتی منتشر نمی‌شود.
+> This repository (formerly `money`, now `money-pwa`) stays online for reference. Copies that are already running keep working, but there will be no new features, bug fixes or security fixes.
 
 A personal accounting app for a person or a family, in Persian (right to left) and English. Record income, expenses and transfers by hand, from a CSV file, or by telling Claude or ChatGPT, and see where the money goes.
 
